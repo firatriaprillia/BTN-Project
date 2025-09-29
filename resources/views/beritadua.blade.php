@@ -1,0 +1,74 @@
+<x-header />
+
+<!-- berita atas -->
+<div class="section bg-primary-subtle">
+ <div class="container">
+    <div class="row justify-content-center">
+        <h2 class="text-center text-warning fw-bold mt-4">Berita</h2>
+        <div class="col-lg-12 my-3">
+            <div class="card">
+                <h3 class="px-1">Job Fair</h3>
+                <img class="px-3" src="https://lh3.googleusercontent.com/pw/AP1GczM5muonpdnOO5zATR-yIQCh5JCF3PtjFoqAx7miCq_pao2jNncSuirRDBhrCm0_l_uecZFC434oXnUkf3FGP-4Cs7B8jWHaOJSvg7H0oegR9nxDEGLn673s_IxIORVxBrG8fwun_3WdoY9tJMN-gFu4=w962-h641-s-no-gm" alt="">
+                <div class="px-3">
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repudiandae voluptate ducimus laborum asperiores deleniti error laudantium. Cum corporis repellendus, nemo alias praesentium eum vel ipsum quibusdam voluptatibus? Doloribus molestiae voluptatum delectus magni voluptatibus. Quasi deserunt corrupti reiciendis, laudantium quae eveniet nulla vero id, at nesciunt quaerat laborum, mollitia amet illum?</p> 
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatem assumenda voluptates cupiditate dolor animi consectetur voluptas, adipisci, commodi molestias praesentium, ipsa architecto reprehenderit cum explicabo exercitationem. Harum neque saepe iste?</p> 
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quia commodi non iusto!</p>
+                </div>
+            </div>
+        </div>
+        <h2 class="text-center text-warning fw-bold mt-4">Berita Lainnya</h2>
+        <div class="col-lg-6 mt-3">
+            <div class="card">
+                <h3 class="px-1">Lorem ipsum dolor sit amet.</h3>
+                <img class="px-3" src="https://radartasik.disway.id/upload/dd51519590b3e5dd2c2f2bf50ec43f6a.jpeg" alt="">
+                <div class="px-3">
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repudiandae voluptate ducimus laborum asperiores deleniti error laudantium. Cum corporis repellendus, nemo alias praesentium eum vel ipsum quibusdam voluptatibus? Doloribus molestiae voluptatum delectus magni voluptatibus. Quasi deserunt corrupti reiciendis, laudantium quae eveniet nulla vero id, at nesciunt quaerat laborum, mollitia amet illum?</p> 
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatem assumenda voluptates cupiditate dolor animi consectetur voluptas, adipisci, commodi molestias praesentium, ipsa architecto reprehenderit cum explicabo exercitationem. Harum neque saepe iste?</p> 
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quia commodi non iusto!</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-6 mt-3">
+            <div class="card justify-content-center">
+                <h3 class="px-1">Lorem ipsum dolor sit amet.</h3>
+                <img class="px-3" src="https://radartasik.id/wp-content/uploads/2024/05/Duta-Safety-Riding-SMKN-4-Tasikmalaya-.webp" alt="">
+                <div class="px-3">
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repudiandae voluptate ducimus laborum asperiores deleniti error laudantium. Cum corporis repellendus, nemo alias praesentium eum vel ipsum quibusdam voluptatibus? Doloribus molestiae voluptatum delectus magni voluptatibus. Quasi deserunt corrupti reiciendis, laudantium quae eveniet nulla vero id, at nesciunt quaerat laborum, mollitia amet illum?</p> 
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatem assumenda voluptates cupiditate dolor animi consectetur voluptas, adipisci, commodi molestias praesentium, ipsa architecto reprehenderit cum explicabo exercitationem. Harum neque saepe iste?</p> 
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quia commodi non iusto!</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-6 mt-3 mb-5">
+            <div class="card justify-content-center">
+                <h3 class="px-1">Lorem ipsum dolor sit amet.</h3>
+                <img class="px-3" src="https://radartasik.id/wp-content/uploads/2023/10/SMKN-4.jpg" alt="">
+                <div class="px-3">
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repudiandae voluptate ducimus laborum asperiores deleniti error laudantium. Cum corporis repellendus, nemo alias praesentium eum vel ipsum quibusdam voluptatibus? Doloribus molestiae voluptatum delectus magni voluptatibus. Quasi deserunt corrupti reiciendis, laudantium quae eveniet nulla vero id, at nesciunt quaerat laborum, mollitia amet illum?</p> 
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatem assumenda voluptates cupiditate dolor animi consectetur voluptas, adipisci, commodi molestias praesentium, ipsa architecto reprehenderit cum explicabo exercitationem. Harum neque saepe iste?</p> 
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quia commodi non iusto!</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-6 mt-3 mb-5">
+            <div class="card justify-content-center">
+                <h3 class="px-1">Lorem ipsum dolor sit amet.</h3>
+                <img class="px-3" src="https://radartasik.disway.id/upload/dd51519590b3e5dd2c2f2bf50ec43f6a.jpeg" alt="">
+                <div class="px-3">
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repudiandae voluptate ducimus laborum asperiores deleniti error laudantium. Cum corporis repellendus, nemo alias praesentium eum vel ipsum quibusdam voluptatibus? Doloribus molestiae voluptatum delectus magni voluptatibus. Quasi deserunt corrupti reiciendis, laudantium quae eveniet nulla vero id, at nesciunt quaerat laborum, mollitia amet illum?</p> 
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatem assumenda voluptates cupiditate dolor animi consectetur voluptas, adipisci, commodi molestias praesentium, ipsa architecto reprehenderit cum explicabo exercitationem. Harum neque saepe iste?</p> 
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quia commodi non iusto!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+ </div>
+</div>
+
+<x-footer />
+
+
+
+ <script src="./script/bs/bootstrap.min.js"></script>
+</body>
+</html>
