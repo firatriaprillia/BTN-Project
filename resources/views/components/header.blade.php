@@ -6,13 +6,13 @@
     <link rel="stylesheet" href="./style/bs/bootstrap.min.css">
     <link rel="stylesheet" href="./style/style.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-    <title>SMKN 9 Bandung</title>
+    <title>SMKN 4 Tasikmalaya</title>
 </head>
 <body>
     <!-- navbar -->
     <nav class="navbar navbar-expand-lg bg-primary-subtle sticky-top shadow">
 <div class="container-fluid">
-    <a class="navbar-brand fw-bold text-primary"><img src="./assets/logo/logo.png" width="30px"> SMKN 9 Bandung</a>
+    <a class="navbar-brand fw-bold text-primary"><img src="./assets/logo/logo.png" width="30px"> SMKN 4 Tasikmalaya</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>

@@ -1,20 +1,61 @@
 <x-header />
+{{-- informasi sekolah --}}
+<h2 class="fw-bold text-center py-3 text-primary">Informasi Sekolah</h2>
+<div class="bg-primary-subtle">
+    <div class="container py-5 px-5 ">
+      <div class="card shadow py-5 px-5 ">
+        <div class="row align-items-center">
+          <div class="col-4">
+            <img src="./assets/logo/logo.png" style="width: 230px; padding-left:30px;">
+          </div>
+          <div class="col-8">
+          <table class=" table table-bordered bg-white">
+            <tbody>
+              <tr>
+                <th>Nama Sekolah</th>
+                <td>SMKN 4 Tasikmalaya</td>
+              </tr>
+              <tr>
+                <th>NPSN</th>
+                <td>20276063</td>
+              </tr>
+              <tr>
+                <th>Nomor Statistik Sekolah</th>
+                <td>401327810004</td>
+              </tr>
+              <tr>
+                <th>Alamat</th>
+                <td>Jalan Depok RT 02 RW 05</td>
+              </tr>
+              <tr>
+                <th>Telepon</th>
+                <td>+(62)256 312059</td>
+              </tr>
+              <tr>
+                <th>Email</th>
+                <td>info@smkn4tsm.sch.id</td>
+              </tr>
+            </tbody>
+          </table>
+          </div>
+        </div>
+      </div>
+    </div>
+</div>
+{{-- tutup informasi sekolah --}}
+
 <!-- sejarah -->
 <div class="section bg-warning-subtle">
   <div class="container d-flex justify-content-center">
-    <div class="card mt-5 mb-5" style="width: 1350px; height: 650px;">
+    <div class="card mt-5 mb-5" style="width: 1350px; height: 580px;">
       <div class="row g-0">
         <div class="col-md-4 ">
           <img src="./assets/images/pakur.png" class="img-fluid rounded-start" alt="...">
         </div>
         <div class="col-md-8">
           <div class="card-body">
-            <h3 class="card-title fw-bold">Sejarah Singkat SMKN 9 Bandung</h3> <br>
-            <h6 class="card-text">1958-1965 SGKP (Sekolah Guru Kepandaian Putri) dengan tiga pilihan yaitu Rumah Tangga, Menjahit dan Kerajinan. Pendidikan di SGKP ditempuh dalam 4 tahun menggunakan kurikulum 1957. Kemampuan lulusan yang diharapkan adalah menjadi guru SKKP yang setingkat SMP.</h6> <br>
-            <h6 class="card-text">1965-1976 SGKP kemudian berubah menjadi SKKA (Sekolah Kesejahteraan Keluarga Atas), adapun SKKA ini mempunyai tiga jurusan yaitu Rumah Tangga, Tata Boga dan Busana. Pendidikan SKKA ditempuh selama 3 tahun dan menggunakan kurikulum 1964. Lulusan SKKA ini diharapkan menjadi pengelola rumah tangga untuk meningkatkan kesejahteraan keluarga.</h6> <br>
-            <h6 class="card-text">1976-1996 SKKA berubah nama menjadi SMKK (Sekolah Menengah Kesejahteraan Keluarga) Negeri 1 Bandung. SMKK Negeri 1 ini mempunyai 4 jurusan yaitu Tata Boga, Akomodasi Perhotelan, Tata Busana dan Tata Kecantikan. Pendidikan di SMKK ditempuh selama 3 tahun dengan menggunakan kurikulum 1976 dan 1984. Kemampuan lulusan yang diharapkan adalah menjadi pengelola dn pekerja yang sesuai dengan bidang keahliannya.</h6> <br>
-            <h6 class="card-text">1996-sekarang Perubahan nama menjadi SMK (Sekolah Menengah Kejuruan) Negeri 9 Bandung Kelompok Pariwisata. SMK Negeri 9 mempunyai 3 bidang keahlian, yaitu bidang keahlian Pariwisata, Bidang Keahlian Tata Kecantikan dan Bidang Keahlian Tata Busana. Dari ketiga keahlian ternagi menjadi 4 program keahlian yaitu untuk bidang keahlian Pariwisata menjadi 2 program yaitu Tata Boga dan Akomodasi Perhotelan, bidang keahlian Tata Kecantikan menjadi Tata Kecantikan Kulit dan Rambut, sedangkan bidang keahlian Tata Busana menjadi Program Keahlian Tata Busana. Pendidikan di SMK Negeri 9 Bandung ditempuh selama 3 tahun dengan mengacu pada kurikulum edisi 1999.</h6> <br>
-            <h6 class="card-text">Kemampuan yang diharapkan adalah menjadi pekerja, berwirausaha dan melanjutkan ke Perguruan Tinggi.</p> <br>
+            <h3 class="card-title fw-bold">Sejarah Singkat SMKN 4 Tasikmalya</h3> <br>
+            <p class="card-text fw-bold">Sejalan dengan Program Pemerintah dibidang pendidikan Menengah Kejuruan pada saat itu yakni pemerataan akses ditambah pula dengan banyaknya keinginan masyarakat yang mengharapkan adanya SMK Negeri di daerah Kecamatan Purbaratu Kota Tasikmalaya, terutama untuk menampung tamatan dari SLTP yang ingin melanjutkan ke SMK maka beberapa tokoh masyarakat, unsur pejabat pemerintah di Kecamatan Purbaratu Kota Tasikmalaya mengusulkan kepada pemerintah Kota Tasikmalaya dan Pemerintah Provinsi Jawa Barat, agar berdirinya SMK Negeri di Kecamatan Purbaratu Kota Tasikmalaya. Setelah melalui perjuangan yang sangat panjang dari berbagai pihak khususnya Disdik Kota Tasikmalaya dan pihak-pihak terkait lainnya sesuai prosedur dan ketentuan yang berlaku pada waktu itu dengan mengucapkan syukur Alhamdulillah akhirnya pada tahun pelajaran 2010/2011 SMK Negeri 4 Tasikmalaya mulai berdiri, pada awalnya membuka Kompetensi Keahlian Teknik Komputer dan Jaringan dengan pendaftar peserta Didik Baru pada waktu itu berjumlah 44 orang. Pada awalnya tempat belajar menumpang di SMP Negeri 17 Kota Tasikmalaya, dan sekolah induknya adalah SMK Negeri 2 Kota Tasikmalaya, Untuk Tenaga pendidik dan Tenaga Kependidikan masih dibantu sepenuhnya oleh kedua sekolah tersebut. Pada tahun 2012 keluarlah surat Izin Pendirian berdasarkan keputusan kepala Badan Pelayanan Perizinan Terpadu Kota Tasikmalaya No. 420/9/SK-BPPT/2012 Tanggal 06 Februari 2012</p> <br>
           </div>
         </div>
       </div>
@@ -30,22 +71,26 @@
       <h2 class="text-center bg-primary-subtle text-primary fw-bold">Visi dan Misi</h2>
         <div class="col-6">
             <h3>Visi</h3>
-            <p>Terwujudnya sumber daya manusia “SMART” (Someah, Motekar, Aktif, Religius, Tangguh) dalam menghadapi tantangan global</p>
+            <p>Terwujudnya lulusan yang cerdas, aktif, kompetitif, adaptif dan produktif berlandaskan iman dan taqwa.</p>
         </div>
         <div class="col-6">
             <h3 class="text-center">Misi</h3>
-               <p>1. Menumbuhkan dan menguatkan Pendidikan karakter</p>
-               <p>2. Meningkatkan kualitas pembelajaran yang selaras dengan kebutuhan industri</p>
-               <p>3. Mengembangkan jiwa wirausaha dan kemandirian dalam Masyarakat</p>
-               <p>4. Menguatkan pembinaan keimanan dan ketaqwaan terhadap Tuhan Yang Maha Esa</p>
-               <p>5. Menerapkan penguasaan IPTEK dalam pemebelajaran</p>
+               <p> 1. Menyiapkan Sumber Daya Manusia yang cerdas dan kompeten baik hardskill maupun softskill.</p>
+               <p> 2. Meningkatkan dan mengembangkan aktifitas serta kreatifitas seluruh warga sekolah dalam berbagai kegiatan positif.</p>
+               <p> 3. Mewujudkan manajemen pengelolaan yang efektif, efesien, transparan, akuntabel dan layanan prima.</p>
+               <p> 4. Menumbuhkan dan mengembangkan potensi dan kemampuan Sumber Daya Manusia yang berdaya saing tinggi melalui berbagai kegiatan akademik maupun non akademik.</p>
+               <p> 5. Menyelenggarakan berbagai program kegiatan dalam upaya meningkatkan Sumber Daya Manusia yang mampu menyesuaikan dengan perkembangan.</p>
+               <p> 6. Mengembangkan sarana prasarana dan lingkungan sekolah yang menyenangkan sebagai wadah menumbuhkembangkan daya kreasi dan inovasi untuk menghasilkan produk teknologi tepat guna.</p>
+               <p> 7. Membangun jiwa wirausaha yang handal melalui pembelajaran Teaching Factory (TEFA) dan Kelas Industri.</p>
+               <p> 8. Menjalin dan mengembangkan kemitraan dengan Industri dan Dunia Kerja (IDUKA) serta lembaga lainnya yang relevan.</p>
+               <p> 9. Menanamkan dan membudayakan sikap dan perilaku yang baik pada aktivitas di sekolah maupun dalam kehidupan sehari-hari.</p>
         </div>
     </div>
   </div>
 </div>
  <!-- tutup vm -->
 
- <!-- tujuan saran -->
+ {{-- <!-- tujuan saran -->
 <div class="section bg-primary">
   <div class="container">
     <div class="col-lg-12 mt-2">
@@ -78,7 +123,7 @@
     </div>
   </div>
 </div>
- <!-- tutup tujuan saran -->
+ <!-- tutup tujuan saran --> --}}
 
 <!-- footer -->
 <x-footer />
